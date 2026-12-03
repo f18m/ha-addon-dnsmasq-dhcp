@@ -166,3 +166,5 @@ privileged:
   # NET_ADMIN is required to allow dnsmasq to bind to (all) network interfaces specified in the config
   # and bind to the DNS port 53 and the DHCP port 67
   - NET_ADMIN
+  # NET_RAW is required by dnsmasq to send and receive raw network packets (DHCP traffic)
+  - NET_RAW

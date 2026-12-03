@@ -5,6 +5,16 @@ For the full changelog please check https://github.com/f18m/ha-addon-dnsmasq-dhc
 This file mainly contains only migration instructions from a major version to the next major version. A new major version is released each time there is a backward-incompatible change in the config format.
 Additionally some notable new features are also documented here as well.
 
+## Version 5.1.4
+
+> :warning: Resolve incompatibility with new HomeAssistant 2026.12 Supervisor
+
+The Supervisor 2026.12 shipped with HA 2026 removed some permissions flags and NET_RAW in particular that this app requires.
+**Please upgrade to this version ASAP**
+
+More details [here](https://contributors.home-assistant.io/blog/2026/11/06/apps-fewer-default-capabilities/)
+
+
 ## Version 5.1.3
 
 > :warning: 💥 Revert unstable change introduced in 5.1.2

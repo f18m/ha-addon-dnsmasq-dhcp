@@ -21,7 +21,7 @@ url: https://github.com/f18m/ha-addon-dnsmasq-dhcp-server/tree/main
 #   name: Dnsmasq-DHCP BETA
 #   stage: experimental
 
-version: 5.1.3
+version: 5.1.4
 slug: dnsmasq-dhcp
 name: Dnsmasq-DHCP
 stage: stable

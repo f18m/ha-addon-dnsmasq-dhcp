@@ -36,8 +36,16 @@ function ipvalid() {
 }
 
 function resolve_auto_interfaces() {
+    local has_auto_interfaces
+    has_auto_interfaces=$(jq --raw-output \
+        'any(.interfaces[]?; . == "auto") or any(.dhcp_pools[]?; .interface == "auto")' \
+        "${ADDON_CONFIG_RESOLVED}")
+    if [[ "${has_auto_interfaces}" != "true" ]]; then
+        return
+    fi
+
     # Get the network interface that routes traffic to the internet
-    AUTO_IFACE=$(ip route get 1.1.1.1 2>/dev/null | awk '/dev/{for(i=1;i<=NF;i++) if($i=="dev"){print $(i+1); exit}}')
+    AUTO_IFACE=$(ip route get 1.1.1.1 2>/dev/null | awk '/dev/{for(i=1;i<=NF;i++) if($i=="dev"){print $(i+1); exit}}') || true
 
     if [[ -z "${AUTO_IFACE}" ]]; then
         bashio::log.warning "dnsmasq-init.sh: Could not auto-detect egress network interface; leaving 'auto' values unchanged"

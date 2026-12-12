@@ -8,7 +8,7 @@ require (
 	github.com/b0ch3nski/go-dnsmasq-utils v0.1.2
 	github.com/davidbanham/human_duration/v3 v3.4.0
 	github.com/google/go-cmp v0.7.0
-	github.com/mattn/go-sqlite3 v1.14.53
+	github.com/mattn/go-sqlite3 v1.14.54
 	github.com/miekg/dns v1.1.74
 	github.com/stretchr/testify v1.12.1
 	gopkg.in/yaml.v3 v3.0.1
@@ -16,7 +16,7 @@ require (
 
 require (
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/net v0.64.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )

@@ -88,7 +88,7 @@ jobs:
           # used in the build step of the Dockerfile 
           go-version: '1.27.4'
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: v2.15.0
           working-directory: backend
